@@ -6,6 +6,10 @@
 
 iOS 0.1.0 has been submitted for App Store review.
 
+## Android 0.1.0 build 17 · 2026-11-28 · Public prerelease
+
+- Fixed portrait exports from footage with non-square pixels. Compact MP4 and High Quality HEVC now keep the selected reel dimensions. [APK and release notes](https://github.com/colornhue/ReadyClip/releases/tag/v0.1.0-android-build17)
+
 ## Android 0.1.0 build 16 · 2026-11-28 · Public prerelease
 
 - Install the Play-signed APK on a compatible 64-bit Android phone or tablet running Android 7.0 or later (ARM64 or x86-64). [APK and SHA-256 checksums](https://github.com/colornhue/ReadyClip/releases/tag/v0.1.0-android-build16)
