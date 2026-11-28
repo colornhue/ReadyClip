@@ -4,7 +4,14 @@
 
 ## Unreleased
 
-The current Android and iOS development projects declare version `0.1.0`. The entries below describe development builds.
+iOS 0.1.0 has been submitted for App Store review.
+
+## Android 0.1.0 build 16 · 2026-11-28 · Public prerelease
+
+- Install the Play-signed APK on a compatible 64-bit Android phone or tablet running Android 7.0 or later (ARM64 or x86-64). [APK and SHA-256 checksums](https://github.com/colornhue/ReadyClip/releases/tag/v0.1.0-android-build16)
+- Import action-camera footage, review suggested highlights and export a reel on the device. Choose Compact MP4, High Quality HEVC on supported devices or a lossless master for compatible footage.
+
+## Earlier Android and iOS 0.1.0 development builds
 
 ### Added
 
