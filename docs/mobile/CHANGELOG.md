@@ -10,6 +10,8 @@ Apple approved ReadyClip for the App Store. The U.S. listing was still pending w
 
 ## Android 0.1.0 build 17 · 2026-11-28 · Public prerelease
 
+- As of November 30, download this APK from the [GitHub prerelease](https://github.com/colornhue/ReadyClip/releases/tag/v0.1.0-android-build17). The [ReadyClip website](https://github.com/colornhue/ReadyClip/commit/2152f7391389128c89ff40f65d6c1a185191100f) removed its direct APK link.
+
 - Fixed portrait exports from footage with non-square pixels. Compact MP4 and High Quality HEVC now keep the selected reel dimensions. [APK and release notes](https://github.com/colornhue/ReadyClip/releases/tag/v0.1.0-android-build17)
 
 ## Android 0.1.0 build 16 · 2026-11-28 · Public prerelease
