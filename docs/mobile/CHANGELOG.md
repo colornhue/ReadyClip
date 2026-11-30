@@ -4,7 +4,9 @@
 
 ## Unreleased
 
-iOS 0.1.0 has been submitted for App Store review.
+## iOS 0.1.0 · 2026-11-30 · Approved for distribution
+
+Apple approved ReadyClip for the App Store. The U.S. listing was still pending when checked.
 
 ## Android 0.1.0 build 17 · 2026-11-28 · Public prerelease
 
