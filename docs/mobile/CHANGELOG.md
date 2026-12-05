@@ -4,6 +4,10 @@
 
 ## Unreleased
 
+## iOS · 2026-12-05 UTC · App Store listing observed
+
+The [ReadyClip App Store page](https://apps.apple.com/app/id6840257914) lists the app as free for iPhone and iPad.
+
 ## iOS 0.1.0 · 2026-11-30 · Approved for distribution
 
 Apple approved ReadyClip for the App Store. The U.S. listing was still pending when checked.
