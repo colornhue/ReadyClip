@@ -4,6 +4,10 @@
 
 ## Unreleased
 
+## iOS 2.1.0 · 2026-12-06 UTC · Approved for distribution
+
+Apple approved ReadyClip 2.1.0 for distribution. Public availability of this version on the [App Store](https://apps.apple.com/us/app/readyclip/id6840257914) remained unconfirmed.
+
 ## Mobile downloads · 2026-12-06 UTC
 
 The [download page](https://github.com/colornhue/ReadyClip/commit/f347ad47018ef7b32a62c55936ada9525e4b2d71) now links directly to the [Android 0.1.0 build 17 APK](https://github.com/colornhue/ReadyClip/releases/tag/v0.1.0-android-build17) and the [App Store listing for iPhone and iPad](https://apps.apple.com/us/app/readyclip/id6840257914). On the homepage, [Downloads](https://github.com/colornhue/ReadyClip/commit/3e88650e638182f664afaeff731169e45e0cc7cb) leads to the **Android beta** and **iPhone & iPad** buttons. The site reported that iOS 2.1.0 had been submitted for App Review.
