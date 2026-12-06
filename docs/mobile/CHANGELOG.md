@@ -4,9 +4,13 @@
 
 ## Unreleased
 
-## iOS 2.1.0 · 2026-12-06 UTC · Approved for distribution
+## iOS 2.1.0 · 2026-12-06 UTC · Released on the U.S. App Store
 
-Apple approved ReadyClip 2.1.0 for distribution. Public availability of this version on the [App Store](https://apps.apple.com/us/app/readyclip/id6840257914) remained unconfirmed.
+- Open local videos from Photos in place.
+- Find imported clips below **Add footage**.
+- Use **Optimize For** to format exports for five social platforms.
+
+[ReadyClip on the U.S. App Store](https://apps.apple.com/us/app/readyclip/id6840257914)
 
 ## Mobile downloads · 2026-12-06 UTC
 
