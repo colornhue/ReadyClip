@@ -4,6 +4,10 @@
 
 ## Unreleased
 
+## Mobile downloads · 2026-12-06 UTC
+
+The [download page](https://github.com/colornhue/ReadyClip/commit/f347ad47018ef7b32a62c55936ada9525e4b2d71) now links directly to the [Android 0.1.0 build 17 APK](https://github.com/colornhue/ReadyClip/releases/tag/v0.1.0-android-build17) and the [App Store listing for iPhone and iPad](https://apps.apple.com/us/app/readyclip/id6840257914). The site reports that iOS 2.1.0 was submitted for App Review.
+
 ## iOS · 2026-12-05 UTC · App Store listing observed
 
 The [ReadyClip App Store page](https://apps.apple.com/app/id6840257914) lists the app as free for iPhone and iPad.
