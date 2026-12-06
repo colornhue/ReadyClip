@@ -35,11 +35,6 @@
     <a class="skip-link" href="#main">Skip to content</a>
 
     <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <symbol id="apple" viewBox="0 0 24 24">
-        <path
-          d="M17.05 12.536c.03 3.1 2.75 4.13 2.75 4.14-.02.07-.43 1.49-1.43 2.96-.87 1.28-1.77 2.55-3.2 2.58-1.4.03-1.84-.84-3.44-.84-1.59 0-2.08.81-3.4.87-1.38.05-2.43-1.38-3.31-2.65-1.78-2.58-3.15-7.35-1.33-10.51.9-1.57 2.52-2.57 4.27-2.6 1.36-.03 2.64.91 3.47.91.83 0 2.39-1.13 4.03-.96.69.03 2.62.28 3.86 2.1-.1.06-2.31 1.35-2.28 4.02ZM14.46 4.66c.73-.88 1.22-2.12 1.09-3.34-1.06.04-2.34.71-3.11 1.61-.68.78-1.29 2.03-1.13 3.21 1.18.09 2.39-.6 3.15-1.48Z"
-        />
-      </symbol>
       <symbol id="mac" viewBox="0 0 24 24">
         <path
           d="M3 3h18a2 2 0 0 1 2 2v12H1V5a2 2 0 0 1 2-2zm0 2v10h18V5zM1 19h22v1a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1z"
@@ -233,45 +228,64 @@
             Download <span class="accent">ReadyClip.</span>
           </h2>
           <p>Your footage stays on your devices.</p>
-          <ul class="platforms">
+          <ul class="store-badges">
             <li>
-              <a
-                class="button button-primary"
-                href="https://apps.apple.com/us/app/readyclip/id6840257914"
-                ><svg aria-hidden="true"><use href="#apple"></use></svg>iPhone
-                &amp; iPad</a
-              >
+              <a href="https://apps.apple.com/us/app/readyclip/id6840257914">
+                <img
+                  src="home-app-store.svg"
+                  width="120"
+                  height="40"
+                  alt="Download ReadyClip for iPhone and iPad on the App Store"
+                  decoding="async"
+                />
+              </a>
+              <span aria-hidden="true">iPhone &amp; iPad</span>
             </li>
             <li>
               <a
-                class="button button-outline"
-                href="https://github.com/colornhue/ReadyClip/releases/download/v2.1.0-macos-build20/ReadyClip-2.1.0-build-20-macOS-universal-notarized.zip"
-                ><svg aria-hidden="true"><use href="#mac"></use></svg>Mac
-                beta</a
-              >
-            </li>
-            <li>
-              <a
-                class="button button-outline"
                 href="https://apps.microsoft.com/detail/9NSF336NBZ0P?hl=en-US&amp;gl=US"
-                ><svg aria-hidden="true"><use href="#windows"></use></svg
-                >Windows</a
               >
-            </li>
-            <li>
-              <a
-                class="button button-outline"
-                href="https://github.com/colornhue/ReadyClip/releases/download/v0.1.0-android-build17/ReadyClip-0.1.0-Android-build-17.apk"
-                ><svg aria-hidden="true"><use href="#android"></use></svg
-                >Android beta</a
-              >
+                <img
+                  src="home-microsoft-store.svg"
+                  width="161"
+                  height="44"
+                  alt="Download ReadyClip for Windows from the Microsoft Store"
+                  decoding="async"
+                />
+              </a>
+              <span aria-hidden="true">Windows</span>
             </li>
           </ul>
-          <a
-            class="windows-beta"
-            href="https://github.com/colornhue/ReadyClip/releases/download/v2.1.0-windows-build6/ReadyClip-2.1.0-build-6-Windows-x64-Setup.exe"
-            >Windows beta installer</a
-          >
+
+          <div class="direct-downloads">
+            <h3>Direct downloads</h3>
+            <ul class="direct-links">
+              <li>
+                <a
+                  href="https://github.com/colornhue/ReadyClip/releases/download/v2.1.0-macos-build20/ReadyClip-2.1.0-build-20-macOS-universal-notarized.zip"
+                >
+                  <svg aria-hidden="true"><use href="#mac"></use></svg>
+                  <span>Mac <small>Beta ZIP</small></span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://github.com/colornhue/ReadyClip/releases/download/v0.1.0-android-build17/ReadyClip-0.1.0-Android-build-17.apk"
+                >
+                  <svg aria-hidden="true"><use href="#android"></use></svg>
+                  <span>Android <small>Beta APK</small></span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://github.com/colornhue/ReadyClip/releases/download/v2.1.0-windows-build6/ReadyClip-2.1.0-build-6-Windows-x64-Setup.exe"
+                >
+                  <svg aria-hidden="true"><use href="#windows"></use></svg>
+                  <span>Windows <small>Beta installer</small></span>
+                </a>
+              </li>
+            </ul>
+          </div>
         </div>
       </section>
     </main>
