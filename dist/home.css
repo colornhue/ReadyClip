@@ -609,8 +609,14 @@ footer {
   .hero {
     padding-top: 2.55rem;
   }
+  .display {
+    font-style: normal;
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    line-height: 1.12;
+  }
   .hero h1 {
-    font-size: clamp(2.05rem, 10vw, 3.85rem);
+    font-size: clamp(1.875rem, 8.8vw, 3.4rem);
   }
   .hero-copy p {
     margin-top: 1rem;
@@ -665,6 +671,9 @@ footer {
   }
   .download {
     padding-block: 2.9rem 2.45rem;
+  }
+  .download h2 {
+    font-size: clamp(1.7rem, 7.5vw, 2.75rem);
   }
   .direct-links a {
     flex-direction: column;
