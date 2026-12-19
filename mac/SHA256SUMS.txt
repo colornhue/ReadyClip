@@ -1,0 +1,2 @@
+1d826b2a61a92025b0673fbced063acdaa943c6996fd3f761941805ee0027255  ReadyClip-3.0.0-macOS-universal-notarized.zip
+8940d228707a8d1693760a81735b1c11927a88a27f5c30657678aa8aedfc5b8e  ReadyClip-3.0.0-macOS-Intel-High-Sierra.zip

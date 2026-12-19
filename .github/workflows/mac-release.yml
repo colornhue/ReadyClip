@@ -1,0 +1,49 @@
+name: Verify and publish ReadyClip 3 for Mac
+on:
+  push:
+    branches: [release/macos-3.0.0-build2]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: macos-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate both signed downloads
+        working-directory: mac
+        run: |
+          set -eu
+          shasum -a 256 -c SHA256SUMS.txt
+          for zip in *.zip; do ditto -x -k "$zip" "$RUNNER_TEMP/apps"; done
+          cd "$RUNNER_TEMP/apps"
+          for app in "ReadyClip V3.app" "ReadyClip Legacy.app"; do
+            codesign --verify --deep --strict --all-architectures "$app"
+            codesign -dvv "$app" 2>&1 | grep -F 'TeamIdentifier=S379YYSQCN'
+            xcrun stapler validate "$app"
+            spctl -a -vv -t execute "$app"
+            test "$(plutil -extract CFBundleVersion raw "$app/Contents/Info.plist")" = 2
+          done
+          for exe in "ReadyClip V3.app"/Contents/MacOS/*; do
+            lipo -archs "$exe" | grep x86_64 | grep arm64
+          done
+  publish:
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Publish verified downloads
+        env:
+          GH_TOKEN: ${{ github.token }}
+        working-directory: mac
+        run: |
+          set -eu
+          sha256sum -c SHA256SUMS.txt
+          gh release create v3.0.0-macos-build2 --target "$GITHUB_SHA" --prerelease --title 'ReadyClip 3 for Mac · Build 2' --notes-file notes.md *.zip SHA256SUMS.txt
