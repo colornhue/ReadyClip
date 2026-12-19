@@ -4,6 +4,10 @@
 
 ## Unreleased
 
+## iOS 3.0.0 · 2026-12-19 UTC · Approved for distribution
+
+Apple approved version 3.0.0. At the time of the check, the [U.S. App Store](https://apps.apple.com/us/app/readyclip/id6840257914) still offered 2.1.0.
+
 ## Android closed-test access · 2026-12-19 UTC
 
 U.S. testers can [request access on Google Groups](https://groups.google.com/g/readyclip-android-beta). After approval, use the same Google account to [opt in on Google Play](https://play.google.com/apps/testing/app.readyclip.mobile). The test asks participants to stay opted in for 14 days, make a reel and share private feedback. A camera is optional.
