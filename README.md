@@ -1,17 +1,12 @@
-# <img src="docs/brand/readyclip-mark.png" alt="" width="65" height="39" align="center"> ReadyClip
+# ReadyClip
 
-**Find the moments you want to share.** ReadyClip suggests highlights from your action-camera footage. Review the cuts, choose what makes the reel, and export it on your own computer.
+Find highlights in action camera footage, choose the cuts and export a reel on your device. [ReadyClip website](https://readyclip.studio/) · [Privacy policy](https://readyclip.studio/privacy.html)
 
-## Desktop beta
+## ReadyClip 3 desktop downloads
 
-### Windows x64
+- [Mac](https://github.com/colornhue/ReadyClip/releases/tag/v3.0.0-macos-build2) · The universal app runs on macOS 13 and later. The reduced-feature Intel edition targets macOS High Sierra 10.13 and later. Both downloads are notarized.
+- [Windows](https://github.com/colornhue/ReadyClip/releases/tag/v3.0.0-windows-build2) · The x64 installer targets Windows 10 22H2 and Windows 11 with WebView2. The desktop installer is unsigned. Check the SHA-256 against the release before installing.
 
-Download the portable ZIP for Windows x64, extract the full archive, and open `App/ReadyClip.exe`. ReadyClip offers Compact MP4, High Quality HEVC, and a lossless video master.
+Open **Add footage → Connect to camera wirelessly** to browse supported cameras in version 3. Keep the camera powered on and connected during preview and export. Camera and firmware support varies. You can also edit from a card, cable or local file.
 
-The 0.5.4 beta release includes the portable app, SHA-256 checksums, and matching third-party source. [Windows download and release notes](https://github.com/colornhue/ReadyClip/releases/tag/v0.5.4-beta)
-
-### macOS
-
-Download the Apple-notarized universal ZIP, unzip it, and move `ReadyClip.app` to Applications. It runs on Intel and Apple silicon Macs and targets macOS 12 or later. [macOS download and release notes](https://github.com/colornhue/ReadyClip/releases/tag/v0.5.4-beta-macos)
-
-[ReadyClip website](https://readyclip.studio/) · [Privacy policy](https://readyclip.studio/privacy.html)
+[Download ReadyClip for iPhone and iPad](https://apps.apple.com/us/app/readyclip/id6840257914) · [Find the Android beta](https://readyclip.studio/#download)
