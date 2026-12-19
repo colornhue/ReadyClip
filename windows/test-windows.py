@@ -37,14 +37,24 @@ with subprocess.Popen([str(engine/'ReadyClip.Media.exe')],cwd=engine,stdin=subpr
         assert found
         print('Highlights',len(found),flush=True)
         cuts=[dict(path=str(clip),start=s,end=s+n) for s,n in [(20,8),(0,9),(47,8),(9,9),(58,9),(28,8),(38,9)]]
-        call(3,'exportNamedReels',json.dumps([cuts]),'Cinematic',30,'high-hevc','ReadyClip-test',str(temp))
-        reel=temp/'ReadyClip-test.mp4'
+        result=call(3,'exportNamedReels',json.dumps([cuts]),'Cinematic',30,'high-hevc','ReadyClip-test',str(temp))
+        reel,=map(Path,result['outputs'])
+        assert reel.is_file() and reel.is_relative_to(temp),reel
         streams=json.loads(subprocess.check_output([probe,'-v','error','-show_streams','-of','json',reel]))['streams']
         for codec in ('hevc','aac'):
             track=next(t for t in streams if t['codec_name']==codec)
             assert abs(float(track['duration'])-60)<0.15,track
         subprocess.run([ff,'-v','error','-xerror','-i',reel,'-map','0:v:0','-map','0:a:0','-f','null','-'],check=True)
+        assert any(subprocess.check_output([ff,'-v','error','-xerror','-i',reel,'-map','0:a','-f','s16le','-']))
         print('Decoded 60s HEVC and AAC through EOF')
+        social=call(4,'exportNamedReels',json.dumps([cuts]),'Cinematic',30,'social-instagram-fit','ReadyClip-social',str(temp))
+        out,=map(Path,social['outputs'])
+        assert out.is_file() and out.is_relative_to(temp)
+        stream=json.loads(subprocess.check_output([probe,'-v','error','-select_streams','v:0','-show_streams','-of','json',out]))['streams'][0]
+        assert stream['codec_name']=='h264' and (stream['width'],stream['height'])==(1080,1920) and abs(float(stream['duration'])-60)<0.15
+        subprocess.run([ff,'-v','error','-xerror','-i',out,'-map','0:v:0','-map','0:a:0','-f','null','-'],check=True)
+        assert any(subprocess.check_output([ff,'-v','error','-xerror','-i',out,'-map','0:a','-f','s16le','-']))
+        print('Decoded 60s social video and audio through EOF')
     finally:
         p.stdin.close()
         p.wait(timeout=30)
