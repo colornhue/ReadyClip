@@ -4,9 +4,13 @@
 
 ## Unreleased
 
-## iOS 3.0.0 · 2026-12-19 UTC · Approved for distribution
+## iOS 3.0.0 · 2026-12-19 UTC · Released on the U.S. App Store
 
-Apple approved version 3.0.0. At the time of the check, the [U.S. App Store](https://apps.apple.com/us/app/readyclip/id6840257914) still offered 2.1.0.
+- Browse recordings on a compatible action camera over Wi-Fi and edit them into a reel without moving the originals off the camera.
+- Preview color grades while editing and play the reel in fullscreen.
+- Export more reliably over a wireless camera connection.
+
+[ReadyClip on the U.S. App Store](https://apps.apple.com/us/app/readyclip/id6840257914)
 
 ## Android closed-test access · 2026-12-19 UTC
 
