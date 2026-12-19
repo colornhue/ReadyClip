@@ -1,0 +1,35 @@
+name: Verify and publish ReadyClip 3 for Windows
+on:
+  push:
+    branches: [release/windows-3.0.0-build2]
+permissions:
+  contents: read
+jobs:
+  native-check:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python -u windows/test-windows.py
+  publish:
+    needs: native-check
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify release bytes and publish the tested installer
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          file=ReadyClip-3.0.0-Windows-x64-Setup.exe
+          cat windows/installer.aa windows/installer.ab windows/installer.ac > "$file"
+          echo "ca86a8bb7fc93e5dd02895e8c3f38d3144f479c5ddab638eee9e605f827e1891  $file" > SHA256SUMS.txt
+          sha256sum --check SHA256SUMS.txt
+          gh release create v3.0.0-windows-build2 --target "$GITHUB_SHA" --prerelease --title 'ReadyClip 3 for Windows x64 · Build 2' --notes-file windows/notes.md "$file" SHA256SUMS.txt
