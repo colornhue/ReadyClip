@@ -469,6 +469,46 @@ svg {
   color: var(--muted);
   font-size: 0.88rem;
 }
+.android-test {
+  max-width: 29rem;
+  margin: 1.9rem auto 0;
+  padding-top: 1.35rem;
+  border-top: 1px solid #7f94be52;
+  scroll-margin-top: 5rem;
+}
+.android-test h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+.android-test p {
+  margin-top: 0.5rem;
+  font-size: 0.96rem;
+  text-wrap: pretty;
+}
+.android-test p a {
+  white-space: nowrap;
+}
+.android-test a {
+  color: var(--blue);
+  text-underline-offset: 0.18em;
+}
+.android-test .request-access {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.85rem;
+  padding: 0.65rem 1rem;
+  margin: 0.9rem auto 0.25rem;
+  border-radius: 0.55rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #081320;
+  background: var(--blue);
+  text-decoration: none;
+}
+.android-test .request-access:hover {
+  filter: brightness(1.12);
+}
 .direct-downloads {
   max-width: 29rem;
   margin: 1.9rem auto 0;
